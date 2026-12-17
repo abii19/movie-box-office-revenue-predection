@@ -105,6 +105,4 @@ The project demonstrates a complete regression workflow using pre-release movie 
 
 ## GitHub repository
 
-[Project repository (placeholder)](https://github.com/your-username/movie-box-office-revenue-prediction)
-
-Replace this sample URL with the actual repository link before submission.
+[https://github.com/abii19/movie-box-office-revenue-predection](https://github.com/abii19/movie-box-office-revenue-predection)
